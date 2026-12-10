@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Business Card</string>
+    <string name="name">Мазуров Влад</string>
+    <string name="profession">Студент</string>
+    <string name="phone">+7 900 123-45-67</string>
+    <string name="email">pochta.pochka@papka.com</string>
+    <string name="city">г. Тверь</string>
+    <string name="avatar_description">Фото владельца визитки</string>
+    <string name="btn_save">Сохранить контакт</string>
+    <string name="msg_saved">Контакт сохранён!</string>
+</resources>
