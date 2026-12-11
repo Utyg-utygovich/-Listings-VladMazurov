@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Tabs</string>
+    <string name="tab_home">Главная</string>
+    <string name="tab_counter">Счётчик</string>
+    <string name="tab_about">О приложении</string>
+    <string name="home_title">Привет!</string>
+    <string name="home_text">Это главная вкладка. Переключайся между вкладками
+сверху — каждая вкладка показывает свой фрагмент.</string>
+    <string name="btn_plus_one">+1</string>
+    <string name="about_title">О приложении</string>
+    <string name="about_text">Учебное приложение к занятию 20: фрагменты и
+вкладки.\nВерсия 1.0</string>
+</resources>
