@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Passwords</string>
+    <string name="title">Мои пароли</string>
+    <string name="empty">Паролей пока нет.\nНажми «Добавить», чтобы сохранить
+первый.</string>
+    <string name="btn_add">Добавить</string>
+    <string name="show_description">Показать пароль</string>
+    <string name="copy_description">Копировать пароль</string>
+    <string name="title_add">Новый пароль</string>
+    <string name="hint_site">Сайт или приложение</string>
+    <string name="hint_login">Логин или почта</string>
+    <string name="hint_password">Пароль</string>
+    <string name="section_generator">Генератор паролей</string>
+    <string name="digits">Цифры</string>
+    <string name="symbols">Спецсимволы</string>
+    <string name="btn_generate">Сгенерировать</string>
+    <string name="btn_save">Сохранить</string>
+</resources>
