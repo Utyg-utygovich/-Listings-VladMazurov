@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Reminder</string>
+    <string name="title">Reminder</string>
+    <string name="hint_text">What should I remind you about?</string>
+    <string name="default_text">Drink some water</string>
+    <string name="btn_now">Remind now</string>
+    <string name="btn_later">In 10 seconds</string>
+    <string name="channel_name">Reminders</string>
+    <string name="notification_title">Reminder</string>
+    <string name="scheduled">I\'ll remind you in 10 seconds. You can minimize the
+app.</string>
+    <string name="permission_denied">Notifications won\'t appear without
+permission. Enable them in the phone settings.</string>
+    <string name="note_card">Tip: the app\'s theme and language follow the phone
+settings.</string>
+</resources>

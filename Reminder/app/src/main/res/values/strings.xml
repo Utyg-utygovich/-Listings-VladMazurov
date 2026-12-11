@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Reminder</string>
+    <string name="title">Напоминалка</string>
+    <string name="hint_text">О чём напомнить?</string>
+    <string name="default_text">Насрать под дверь</string>
+    <string name="btn_now">Напомнить сейчас</string>
+    <string name="btn_later">Через 10 секунд</string>
+    <string name="channel_name">Напоминания</string>
+    <string name="notification_title">Напоминание</string>
+    <string name="scheduled">Напомню через 10 секунд. Можно свернуть
+приложение.</string>
+    <string name="permission_denied">Без разрешения уведомления не появятся.
+Включи их в настройках телефона.</string>
+    <string name="note_card">Подсказка: тема и язык приложения меняются вместе с
+настройками телефона.</string>
+</resources>
