@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Weather</string>
+    <string name="title">Погода</string>
+    <string name="btn_refresh">Обновить</string>
+    <string name="forecast_title">Прогноз на неделю</string>
+    <string name="source">Данные: Open-Meteo.com</string>
+</resources>
