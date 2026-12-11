@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Settings</string>
+    <string name="title">Настройки</string>
+    <string name="hint_name">Как тебя зовут?</string>
+    <string name="label_size">Размер текста</string>
+    <string name="dark_theme">Тёмная тема</string>
+    <string name="notifications">Уведомления</string>
+    <string name="preview_title">Предпросмотр</string>
+    <string name="saved_note">Настройки сохраняются автоматически и не пропадают
+после закрытия приложения</string>
+</resources>
