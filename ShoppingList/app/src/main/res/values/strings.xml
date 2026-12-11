@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Shopping List</string>
+    <string name="title">Список покупок</string>
+    <string name="hint_item">Что купить?</string>
+    <string name="btn_add">Добавить</string>
+    <string name="btn_clear_bought">Убрать купленное</string>
+    <string name="empty">Список пуст. Добавь первую покупку!</string>
+    <string name="delete_description">Удалить</string>
+</resources>
