@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Profile</string>
+    <string name="menu_home">Главная</string>
+    <string name="menu_profile">Профиль</string>
+    <string name="menu_settings">Настройки</string>
+    <string name="home_title">Главная</string>
+    <string name="home_text">Внизу — меню навигации. Загляни в профиль и
+настройки.</string>
+    <string name="btn_edit">Редактировать</string>
+    <string name="edit_title">Редактирование профиля</string>
+    <string name="hint_name">Имя</string>
+    <string name="hint_status">Статус</string>
+    <string name="btn_save">Сохранить</string>
+    <string name="btn_cancel">Отмена</string>
+    <string name="settings_title">Настройки</string>
+    <string name="setting_notifications">Уведомления</string>
+    <string name="setting_sound">Звук</string>
+    <string name="setting_dark">Тёмная тема (скоро)</string>
+</resources>
