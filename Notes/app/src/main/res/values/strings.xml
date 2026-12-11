@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Notes</string>
+    <string name="title">Заметки</string>
+    <string name="hint_note">Новая заметка…</string>
+    <string name="btn_add">Добавить</string>
+    <string name="empty">Заметок пока нет</string>
+    <string name="delete_description">Удалить</string>
+</resources>
