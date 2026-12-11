@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Files</string>
+    <string name="hint_search">Поиск в этой папке</string>
+    <string name="btn_up">Вверх</string>
+    <string name="no_access">Файловому менеджеру нужен доступ ко всем файлам
+телефона</string>
+    <string name="btn_grant">Разрешить доступ</string>
+</resources>
