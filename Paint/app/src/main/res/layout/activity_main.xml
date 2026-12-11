@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="16dp"
+        android:paddingEnd="4dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/title"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnUndo"
+            style="@style/ToolButton"
+            android:contentDescription="@string/undo"
+            app:icon="@drawable/ic_undo" />
+
+        <Button
+            android:id="@+id/btnClear"
+            style="@style/ToolButton"
+            android:contentDescription="@string/clear"
+            app:icon="@drawable/ic_delete" />
+
+        <Button
+            android:id="@+id/btnSave"
+            style="@style/ToolButton"
+            android:contentDescription="@string/save"
+            app:icon="@drawable/ic_save" />
+
+        <Button
+            android:id="@+id/btnShare"
+            style="@style/ToolButton"
+            android:contentDescription="@string/share"
+            app:icon="@drawable/ic_share" />
+
+    </LinearLayout>
+
+    <com.example.paint.DrawingView
+        android:id="@+id/drawingView"
+        android:contentDescription="@string/canvas"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingTop="14dp"
+        android:paddingBottom="8dp">
+
+        <View
+            android:id="@+id/colorBlack"
+            style="@style/PaletteColor"
+            android:backgroundTint="@color/paint_black"
+            android:contentDescription="@string/color" />
+
+        <View
+            android:id="@+id/colorRed"
+            style="@style/PaletteColor"
+            android:backgroundTint="@color/paint_red"
+            android:contentDescription="@string/color" />
+
+        <View
+            android:id="@+id/colorOrange"
+            style="@style/PaletteColor"
+            android:backgroundTint="@color/paint_orange"
+            android:contentDescription="@string/color" />
+
+        <View
+            android:id="@+id/colorYellow"
+            style="@style/PaletteColor"
+            android:backgroundTint="@color/paint_yellow"
+            android:contentDescription="@string/color" />
+
+        <View
+            android:id="@+id/colorGreen"
+            style="@style/PaletteColor"
+            android:backgroundTint="@color/paint_green"
+            android:contentDescription="@string/color" />
+
+        <View
+            android:id="@+id/colorBlue"
+            style="@style/PaletteColor"
+            android:backgroundTint="@color/paint_blue"
+            android:contentDescription="@string/color" />
+
+        <View
+            android:id="@+id/colorPurple"
+            style="@style/PaletteColor"
+            android:backgroundTint="@color/paint_purple"
+            android:contentDescription="@string/color" />
+
+        <View
+            android:id="@+id/colorEraser"
+            style="@style/PaletteColor"
+            android:background="@drawable/bg_eraser"
+
+            android:contentDescription="@string/eraser" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="16dp"
+        android:paddingEnd="8dp">
+
+        <TextView
+            android:id="@+id/tvSize"
+            android:layout_width="96dp"
+            android:layout_height="wrap_content"
+            tools:text="Кисть: 12" />
+
+        <com.google.android.material.slider.Slider
+            android:id="@+id/slSize"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:stepSize="1"
+            android:value="12"
+            android:valueFrom="2"
+            android:valueTo="60" />
+    </LinearLayout>
+</LinearLayout>

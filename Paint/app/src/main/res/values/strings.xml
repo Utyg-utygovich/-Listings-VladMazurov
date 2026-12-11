@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Paint</string>
+    <string name="title">Paint</string>
+    <string name="undo">Отменить</string>
+    <string name="clear">Очистить</string>
+    <string name="save">Сохранить</string>
+    <string name="share">Поделиться</string>
+    <string name="color">Цвет</string>
+    <string name="eraser">Ластик</string>
+    <string name="canvas">Холст</string>
+</resources>
